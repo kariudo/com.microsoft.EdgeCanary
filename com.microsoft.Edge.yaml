@@ -128,8 +128,8 @@ modules:
     sources:
       - type: extra-data
         # From https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-canary
-        url: https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-canary/microsoft-edge-canary_162.0.4479.0-1_amd64.deb
-        sha256: 8ccbf9a6701af2c299081480e4234e41ecd1d4edb6289777f7c545e9f494cc9f
+        url: https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-canary/microsoft-edge-canary_162.0.4480.0-1_amd64.deb
+        sha256: de7ef1923eef124fe5eba5f6f0bd057f321b562652e4a01537e85aada60790f2
         filename: edge.deb
         x-checker-data:
           type: debian-repo
@@ -137,7 +137,7 @@ modules:
           root: https://packages.microsoft.com/repos/edge
           dist: stable
           component: main
-        size: 209730670
+        size: 209702262
       - type: script
         dest-filename: stub_sandbox.sh
         commands:
